@@ -182,14 +182,17 @@
     .hero {
       position: relative;
       display: block;
-      width: 100%;
+      width: min(calc(100% - 48px), 1180px);
       height: auto;
       min-height: 0;
-      aspect-ratio: 1920 / 1000;
-      margin: 0;
+      aspect-ratio: 1536 / 1024;
+      margin: 24px auto 0;
       padding: 0;
       overflow: hidden;
-      background-size: cover;
+      border: 1px solid rgba(199, 161, 90, 0.42);
+      border-radius: 14px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+      background-size: 100% 100%;
       background-position: center center;
       background-repeat: no-repeat;
     }
@@ -249,9 +252,12 @@
       }
       .homepage-header .navigation { min-height: 64px; }
       .hero {
-        aspect-ratio: 1920 / 1000;
-        background-size: cover;
+        width: calc(100% - 32px);
+        aspect-ratio: 1536 / 1024;
+        margin-top: 18px;
+        background-size: 100% 100%;
         background-position: center center;
+        border-radius: 10px;
       }
       .hero-actions { padding: 16px 0 22px; }
       .hero-actions .hero-buttons { display: grid; grid-template-columns: 1fr; }
